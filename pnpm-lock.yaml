@@ -189,14 +189,14 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       '@gyral/core':
-        specifier: 0.3.10
-        version: 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: 0.3.11
+        version: 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
       '@gyral/ssr':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
       '@gyral/time':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
     devDependencies:
       '@axe-core/playwright':
         specifier: 4.14.1
@@ -205,17 +205,17 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.16.0(supports-color@10.2.2))
       '@gyral/devtools':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
       '@gyral/http':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
       '@gyral/router':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))
       '@gyral/testing':
-        specifier: 0.3.10
-        version: 0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vitest@5.1.2)
+        specifier: 0.3.11
+        version: 0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vitest@5.1.2)
       '@hono/node-server':
         specifier: ^2.1.11
         version: 2.1.11(hono@4.13.24)
@@ -553,8 +553,8 @@ packages:
   '@fontsource-variable/sora@5.3.1':
     resolution: {integrity: sha512-51uJPQjPEb8Laes5+iVksx/Zv4sLPbhkF+/d6W8AlD+bsdsEQIROdCd6o9Blt3RVxwtiUup3BdoJjjVips5LGA==}
 
-  '@gyral/core@0.3.10':
-    resolution: {integrity: sha512-OpZz7xzhJakccw6TVlQC+UvgoGQDcfobo2wKtgqEbxlIsXiKN5zgTO4mA3cjpRRZ3vKEvsdB1nY24DArMzL5wQ==}
+  '@gyral/core@0.3.11':
+    resolution: {integrity: sha512-CWL580UsDt7DsvMX8HY74R754w6p8gSF0TP2i+uQOjJVcnOfvf3SvINJARMOTDrqCZBXvA+Zzq6UFmsKURCltw==}
     hasBin: true
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -568,43 +568,43 @@ packages:
       vite:
         optional: true
 
-  '@gyral/devtools@0.3.10':
-    resolution: {integrity: sha512-pf48JDQf219foRRMQxJujRM3+oCI6w7wlZY/XrmS9N9c6UDBV7pS5MUT3X8xBoKVfLX5jNBFvkKp0CjFfiOmcg==}
+  '@gyral/devtools@0.3.11':
+    resolution: {integrity: sha512-E3AcB9HeBVVH13uGjNgOX9fIjhtsOkNRHj8bDYvLqb5ihTcH/ZBFydeU++Qj6FKaTrFOB3H2TGmPHwh+D2z1vA==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
 
-  '@gyral/http@0.3.10':
-    resolution: {integrity: sha512-o+VTylyJgECZyj2idhFZm6qEYWer0U8Zy+S2vExU9yYVLNDt4JznfXeo3HrvBMIAuXhXAYK1B0ww36eznrHTkw==}
+  '@gyral/http@0.3.11':
+    resolution: {integrity: sha512-c6WGgP4l6Cv+66OWmmc53eqyW6L6Blr0gu+iFz/Jb8Oa5UI1sl9veZnOGaFAuVS4tt6/0RWMpIvMtKDmBNYpfw==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
 
-  '@gyral/router@0.3.10':
-    resolution: {integrity: sha512-OT6T1n9xyOQHxL1pjRZ6gSZpFzQhPiaN7QUcnWGWjzLSHWXCCOmdA+B2P6VdH6xlj7udZahSxRIksyzw++93jg==}
+  '@gyral/router@0.3.11':
+    resolution: {integrity: sha512-KlI6VbMug4jfo7hWCqKs7rmfCoT6ZiiKQwdzDWRHq/cLYowT5nUy99FiuSIezO+CM08WpAJVAS1MdEbpGCiTLw==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
 
-  '@gyral/ssr@0.3.10':
-    resolution: {integrity: sha512-p55sq5hTFgS6Lg7+vMBRgScvnGsBRtbSIAYtlZ+8qjdo0tdz3PDx1eu0qrWF4WK0wJPNMXdrmQUSpFTFAzZMqw==}
+  '@gyral/ssr@0.3.11':
+    resolution: {integrity: sha512-aq0Kml4wFMzS3PaLAOW7VBOzTCYxNriGLx9m4WGp1BfX91YGHp5P2dJwGlTTUfqfTsREOsVDST+9RNrM/dJujA==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
       vite: ^8.0.0
     peerDependenciesMeta:
       vite:
         optional: true
 
-  '@gyral/testing@0.3.10':
-    resolution: {integrity: sha512-aokjWxo/Z2845JrFZZ9N1Fxr9qyox1CeH64nZ6t0mvirg26aFCAqZQWiWuHgUivDxVipG6+UGfA0PA6ysBWPCQ==}
+  '@gyral/testing@0.3.11':
+    resolution: {integrity: sha512-WahZE8HJMyRJRrq0+dGaQuhLlTNENwCoBFdV16q+jg0u7vBTlmVxYeqAPGh7LCW018zsFQtsKh9TiLcEUYKjaw==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
       vitest: ^4.1.0 || ^5.0.0
     peerDependenciesMeta:
       vitest:
         optional: true
 
-  '@gyral/time@0.3.10':
-    resolution: {integrity: sha512-nLUIWpm26OLwQSVT73XOXxwIS1yLgAtkh60TRzfgLsE0EGfX47nzOnrk1xbOijejrji3fvkf9rKuVP9UprypKQ==}
+  '@gyral/time@0.3.11':
+    resolution: {integrity: sha512-XeX8MEGu1kXf8sk6Xgd+8hru7fznR4UcNOmtemCl8J32Qy56ROYJY1mUPinhHuNmNDIFHijDkfpeKo43XBxHFw==}
     peerDependencies:
-      '@gyral/core': 0.3.10
+      '@gyral/core': 0.3.11
 
   '@hono/node-server@2.1.11':
     resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
@@ -855,8 +855,8 @@ packages:
   '@sinonjs/commons@3.0.1':
     resolution: {integrity: sha512-K3mCHKQ9sVh8o1C9cxkwxaOmXoAMlDxC1mYyHrjqOWEcBjYr76t96zL2zlj5dUGZ3HSw240X1qgH3Mjf1yJWpQ==}
 
-  '@sinonjs/fake-timers@15.4.0':
-    resolution: {integrity: sha512-DsG+8/LscQIQg68J6Ef3dv10u6nVyetYn923s3/sus5eaGfTo1of5WMZSLf0UJc9KDuKPilPH0UDJCjvNbDNCA==}
+  '@sinonjs/fake-timers@15.5.0':
+    resolution: {integrity: sha512-i7HpIYIsUmdSTQbtBjs2b3VqMgDsVDWfzVPV3MuUrXVqJNZmzFB8YJeM9SPms2bGg5zg7HvKH31sPS1WoLLRFg==}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -2230,7 +2230,7 @@ snapshots:
 
   '@fontsource-variable/sora@5.3.1': {}
 
-  '@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@standard-schema/spec': 1.1.0
     optionalDependencies:
@@ -2238,37 +2238,37 @@ snapshots:
       parse5: 8.1.1
       vite: 8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)
 
-  '@gyral/devtools@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
+  '@gyral/devtools@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
 
-  '@gyral/http@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
+  '@gyral/http@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
       '@standard-schema/spec': 1.1.0
 
-  '@gyral/router@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
+  '@gyral/router@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
 
-  '@gyral/ssr@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@gyral/ssr@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
       '@standard-schema/spec': 1.1.0
     optionalDependencies:
       vite: 8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)
 
-  '@gyral/testing@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vitest@5.1.2)':
+  '@gyral/testing@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))(vitest@5.1.2)':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
-      '@sinonjs/fake-timers': 15.4.0
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@sinonjs/fake-timers': 15.5.0
       '@standard-schema/spec': 1.1.0
     optionalDependencies:
       vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
 
-  '@gyral/time@0.3.10(@gyral/core@0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
+  '@gyral/time@0.3.11(@gyral/core@0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
-      '@gyral/core': 0.3.10(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
+      '@gyral/core': 0.3.11(eslint@10.16.0(supports-color@10.2.2))(parse5@8.1.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15))
 
   '@hono/node-server@2.1.11(hono@4.13.24)':
     dependencies:
@@ -2448,7 +2448,7 @@ snapshots:
     dependencies:
       type-detect: 4.0.8
 
-  '@sinonjs/fake-timers@15.4.0':
+  '@sinonjs/fake-timers@15.5.0':
     dependencies:
       '@sinonjs/commons': 3.0.1
 
