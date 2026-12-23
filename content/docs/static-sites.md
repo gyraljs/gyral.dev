@@ -107,7 +107,7 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
     manifest: true, // clientAssetsFromManifest reads it
-    rollupOptions: { input: 'src/entry-client.ts' },
+    rolldownOptions: { input: 'src/entry-client.ts' },
   },
 });
 ```

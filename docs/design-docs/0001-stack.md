@@ -154,3 +154,21 @@ advisories in URI parsing, reached here only through ajv validating the config o
 `GYRAL_PACKAGES_DIR=../gyral/packages`, beside `GYRAL_DOCS_VERSION` and `GYRAL_ERRORS_JSON`, the
 pages, and the MCP docs snapshot taken from them, carry the release's declarations and doc
 comments instead of the previous release's (gyral-ns9; @gyral/mcp 0.3.6 shipped 0.3.5's).
+
+## Addendum: the December update (site-eql, 2026-12-23)
+
+Every dependency moves to its newest version published by 2026-12-09, as in Gyral's December
+update (its ADR 0032): Vite 8.4.2, Vitest 5.1.2, Playwright 1.65.2, ESLint 10.16.0,
+typescript-eslint 8.75.0, Shiki 4.6.1, marked 18.4.1, parse5 8.1.1, Hono 4.13.24 and pnpm 12.28.0
+among them. CI moves to Node 24.24.0, pnpm/action-setup v6.1.1 and setup-node v7.2.0, and
+`pnpm run deploy` to wrangler 4.172.1. `pnpm audit` goes from 24 advisories, all in build and
+development tools, to one: a low one in Hono that concerns AWS Lambda only (fixed in 4.13.26).
+
+- **The site barely changes.** Every built page and text file is identical except for two docs
+  edits: the Vite config on /docs/static-sites/ says `rolldownOptions` (Vite deprecates
+  `rollupOptions`), and /docs/components/ says its note on schemas holds for Vite 8.4 too.
+- **Cloudflare's build** was rehearsed from a clean clone with pnpm 10.11.1, which switches to
+  12.28.0, installs and builds.
+- **The 0.3.10 age exceptions are gone**: that release is more than two weeks old.
+- **Held back, as in Gyral:** TypeScript 7 (gyral-k2r), Hono 5 and stylelint 18, each a change of
+  its own.

@@ -10,7 +10,7 @@ order: 1
 
 Gyral is a set of small packages under the `@gyral` scope on npm, plus `create-gyral`, which
 sets up a new app. Every app needs `@gyral/core`; add the others when you need them. All ten
-packages are released together with the same version number (0.3.10), are ES modules with
+packages are released together with the same version number (0.3.11), are ES modules with
 TypeScript types, and are published from GitHub Actions with
 [npm provenance](https://docs.npmjs.com/generating-provenance-statements).
 
@@ -208,14 +208,14 @@ version you develop against:
 
 ```json
 {
-  "peerDependencies": { "@gyral/core": "^0.3.10" },
-  "devDependencies": { "@gyral/core": "0.3.10" }
+  "peerDependencies": { "@gyral/core": "^0.3.11" },
+  "devDependencies": { "@gyral/core": "0.3.11" }
 }
 ```
 
 - **A peer, never a dependency.** A dependency pinned to one version installs a second core
   whenever the app has another one ([G0015](/errors/#G0015)); a peer uses the app's.
-- **A caret range**: `^0.3.10` is 0.3.10 up to, but not including, 0.4.0. Its lower bound is the
+- **A caret range**: `^0.3.11` is 0.3.11 up to, but not including, 0.4.0. Its lower bound is the
   oldest core you test against. Gyral's own packages pin core exactly because they use its
   internals; a library uses the public API, so any core in the range works. Other Gyral packages
   the library imports, such as `@gyral/http`, are caret peers too.
@@ -227,8 +227,12 @@ version you develop against:
   app's build compiles every template it bundles, `node_modules` included, and reads every
   installed package that lists `@gyral/core`, as a peer too, for the features its components
   use ([what the build reads](/docs/rendering-modes/#what-the-build-reads)).
+- **List the modules that define components** in `sideEffects`, for example
+  `"sideEffects": ["./dist/components/*.js"]`, or leave the field out. `define()` registers its
+  element when its module runs. With `"sideEffects": false`, bundlers drop a module that is
+  imported only for that (`import './card.js'`), and the element never exists.
 - **Test against the range**: run the library's tests with the lowest core its range allows and
-  with the newest. `npx @gyral/mcp@0.3.10 skill --check` in its CI keeps the
+  with the newest. `npx @gyral/mcp@0.3.11 skill --check` in its CI keeps the
   [agent skill](/docs/coding-agents/#the-agent-skill) it carries on the version it develops
   against.
 
@@ -242,14 +246,14 @@ cancellation, concurrency lanes and retries.
 Apps ship only the features they use. `each`, `raw`, hooks, commands, stores and the prop builders
 register themselves when your code first calls them, so an app that never calls one doesn't
 bundle it, and the hydration code is a separate chunk that only server-rendered pages fetch.
-Measured on Gyral's examples at 0.3.10 (KiB gzip, production builds with `gyral()`):
+Measured on Gyral's examples at 0.3.11 (KiB gzip, production builds with `gyral()`):
 
 | App                      | First load | All chunks |
 | ------------------------ | ---------- | ---------- |
-| hello-world              | 9.7        | 12.2       |
+| hello-world              | 9.8        | 12.2       |
 | hello-world, client-only | 8.6        | 8.6        |
-| isomorphic (SSR)         | 15.6       | 18.7       |
-| no-js-first (SSR, forms) | 20.0       | 20.1       |
+| isomorphic (SSR)         | 15.6       | 18.6       |
+| no-js-first (SSR, forms) | 20.1       | 20.2       |
 
 "First load" is the entry chunk and what it imports statically: what a page downloads before any
 lazy `import()`. The no-js-first example loads its components
