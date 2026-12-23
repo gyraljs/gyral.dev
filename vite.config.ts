@@ -15,7 +15,7 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
     manifest: true,
-    rollupOptions: {
+    rolldownOptions: {
       input: ['src/shortcuts.ts', 'src/demo-videos.ts', 'src/styles/site.css'],
     },
   },
